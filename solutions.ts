@@ -3,8 +3,7 @@ function filterEvenNumbers(numbers: number[]): number[] {
     return numbers.filter((num) => num % 2 === 0);
 }
 
-const result = filterEvenNumbers([1, 2, 3, 4, 5, 6]);
-//console.log(result);
+filterEvenNumbers([1, 2, 3, 4, 5, 6]);
 
 // Problem 2
 function reverseString(text: string): string {
@@ -12,7 +11,7 @@ function reverseString(text: string): string {
     let reversedString: string[] = words.reverse();
     return reversedString.join('');
 }
-//console.log(reverseString("typescript"));
+reverseString("typescript");
 
 // Problem 3
 type StringOrNumber = string | number;
@@ -23,15 +22,15 @@ function checkType(value: StringOrNumber): string {
         return "Number";
     }
 }
-//console.log(checkType("Hello"));
-//console.log(checkType(42));
+checkType("Hello");
+checkType(42);
 
 // Problem 4
 function getProperty<T, K extends keyof T>(obj: T, key: K): T[K] {
     return obj[key];
 }
 const user = { id: 1, name: "John Doe", age: 21 };
-//console.log(getProperty(user, "name"));
+getProperty(user, "name");
 
 // Problem 5
 interface Book {
@@ -48,7 +47,7 @@ function toggleReadStatus(book: Book) {
 }
 
 const myBook = { title: "TypeScript Guide", author: "Jane Doe", publishedYear: 2024 };
-//console.log(toggleReadStatus(myBook));
+toggleReadStatus(myBook);
 
 // Problem 6
 class Person {
@@ -71,12 +70,12 @@ class Student  extends Person {
     }
 }
 
-//const student = new Student("Alice", 20, "A");
-//console.log(student.getDetails());
+const student = new Student("Alice", 20, "A");
+student.getDetails();
 
 // Problem 7
 function getIntersection(arr1: number[], arr2: number[]): number[] {
     return arr1.filter(item => arr2.indexOf(item) !== -1);
 }
 
-//console.log(getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7]));
+getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7]);
